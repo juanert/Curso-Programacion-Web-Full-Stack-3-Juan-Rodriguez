@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Básico</title>
+  </head>
+  <body>
+    <main>
+      <!--Primera seccion o seccion introductoria-->
+      <header>
+        <nav>
+          <p>Logo</p>
+          <a href="">
+            <p>Enlace 1</p>
+          </a>
+          <a href="">
+            <p>Enlace 2</p>
+          </a>
+          <a href="">
+            <p>Enlace 3</p>
+          </a>
+        </nav>
+        <div>
+          <h1>Restaurante</h1>
+          <p>Menu</p>
+        </div>
+      </header>
+      <!--Seccion de platillos-->
+      <section>
+        <div>
+          <h2>Titulo del plato</h2>
+          <p>Precio</p>
+          <p>Descripcion</p>
+        </div>
+        <div>
+          <h2>Titulo del plato</h2>
+          <p>Precio</p>
+          <p>Descripcion</p>
+        </div>
+      </section>
+    </main>
+    <!--
+      HTML SEMANTICO
+      En las paginas webs cuando necesitamos agrupar una serie de elementos muchos desarrolladores suelen utilizar
+      la etiqueta DIV para todo, sin embargo. Existe el HTML semantico, esta practica busca utilizar la etiqueta 
+      correcta para cada parte de la pagina web. Hay etiquetas que se comportan exactamente como un div, solo 
+      sirven para agrupar sin embargo tienen ventajas como:
+      - Lectura más fácil
+      - Los buscadores podran reconocer cada una de las partes de tu sitio web más facilmente
+
+      Y tecnicamente esto deberia de ser lo "correcto"
+
+      Algunas de estas etiquetas son
+
+      - header: Seccion que se encuentra en el tope de la pagina web
+      - nav: Barra de navegación
+      - aside: contenido lateral de una pagina web (Hay barras de navegación que pueden estar ubicadas a la derecha
+        o izquierda)
+      - footer: Ultima sección del sitio web (Pie de página) normalmente esta sección suele estar repleta de enlaces
+      - section: abarca una sección del sitio web, una sección es una parte de la pagina que busca cumplir un proposito
+      ej: Seccion de precios, seccion introductoria, seccion de preguntas y respuestas
+      - main: abarca el contenido principal de tu pagina web, el motivo por el cual estas en esa pagina
+      - article: contenido indepente y reutilizable, suele abarcar titular, parrafos e imagenes. (Articulos de noticia)
+    -->
+    <!--
+      Atajos de Emmet para HTML
+      >: significa hijo, es decir. Es una etiqueta dentro de otra
+      +: significa hermano, es una etiqueta que acompaña a la otra al mismo nivel
+      ^: subir nivel, sirve para que una etiqueta quede un nivel mas arriba del actual ej: div>p>span^a
+        genera 
+        <div>
+          <p>
+            <span></span>
+          </p>
+          <a></a>
+        </div>
+      (): sirve para agrupar varios elementos
+      *: multiplicador sirve para agregar una N cantidad de elementos similares
+      $: numeración, sirve para insertar numeros consecutivos en los textos
+      $$: numeración con 0 a la izquierda. Hara lo mismo que el $ pero iniciara siempre con dos digitos, ej: 01
+      {}: contenido, puede utilizarse para colocar el contenido de una etiqueta, ej p{hola} genera <p>Hola</p>
+    -->
+    <!--
+        Crea una seccion que tenga tres divs. El primer div debe de contener un titular y un parrafo que tengan
+        como contenido titulo y parrafo respectivamente.
+
+        El segundo div tendra 5 enlaces cada uno con un boton y con un texto que diga boton (numero)
+
+        el tercero tendra un div, con 3 parrafos y el tercer parrafo tendra dos etiquetas span que digan Hola
+    -->
+  </body>
+</html>
