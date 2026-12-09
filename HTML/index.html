@@ -8,7 +8,7 @@
   <body>
     <main>
       <!--Primera seccion o seccion introductoria-->
-      <header>
+      <header id="header">
         <nav>
           <p>Logo</p>
           <a href="">
@@ -29,16 +29,40 @@
       <!--Seccion de platillos-->
       <section>
         <div>
+          <img width="200px" src="https://jumboalacarta.com.ar/wp-content/uploads/2019/06/shutterstock_521741356.jpg" alt="plato">
           <h2>Titulo del plato</h2>
-          <p>Precio</p>
-          <p>Descripcion</p>
+          <p>Descripcion del plato</p>
         </div>
         <div>
+          <img height="100px" src="https://jumboalacarta.com.ar/wp-content/uploads/2019/06/shutterstock_521741356.jpg" alt="plato">
           <h2>Titulo del plato</h2>
-          <p>Precio</p>
-          <p>Descripcion</p>
+          <p>Descripcion del plato</p>
         </div>
       </section>
+      <section>
+        <h2>Metodos de pago</h2>
+        <ul>
+          <li>Efectivo</li>
+          <li>Tarjeta de debito</li>
+        </ul>
+      </section>
+      <footer>
+        <h2>Formulario de contacto</h2>
+        <form action="">
+          <label for="nombre">Nombre</label>
+          <input name="nombre" type="text" placeholder="Nombre" required>
+          <br>
+          <label for="correo">Correo</label>
+          <input type="email" name="correo" placeholder="Correo" required>
+          <br>
+          <label for="mensaje">Mensaje</label>
+          <textarea name="mensaje" placeholder="Mensaje"></textarea>
+          <br>
+          <input type="submit" value="Enviar">
+        </form>
+        <a href="./intro.html">Ir a la pagina explicativa</a>
+        <a href="#header">Ir al tope de la pagina</a>
+      </footer>
     </main>
     <!--
       HTML SEMANTICO
@@ -88,6 +112,24 @@
         El segundo div tendra 5 enlaces cada uno con un boton y con un texto que diga boton (numero)
 
         el tercero tendra un div, con 3 parrafos y el tercer parrafo tendra dos etiquetas span que digan Hola
+
+        section>(div>h2{titulo}+p{parrafo})+(div>(a>button{boton $})*5)+(div>(p*2+p>span{Hola}*2))
+    -->
+    <!--
+        PROYECTO DE HTML
+        Realiza un CV con HTML semantico que incluya las siguientes secciones:
+        - Seccion introductoria con una imagen, tu nombre y una breve descripcion de ti
+        - Estudios realizados, con una lista de los estudios que hayas realizado
+        - Experiencia laboral, con una lista de los trabajos que hayas tenido
+        - Habilidades, con una lista de tus habilidades
+        - Contacto, con un formulario que tenga los siguientes campos:
+          - Nombre
+          - Correo
+          - Numero de telefono
+          - Mensaje
+          - Boton de enviar
+        - Lista con metodos de contacto, que incluya al menos 3 metodos de contacto (correo, telefono, redes sociales)
+        fecha de entrega: 07/12/26
     -->
   </body>
 </html>
