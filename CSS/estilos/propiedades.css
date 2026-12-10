@@ -1,0 +1,45 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#ejemplo{
+  /*Color de fondo*/
+  background-color:brown;
+  /*Color de texto*/
+  color: aliceblue;
+  /*Tamaño de texto*/
+  font-size: 24px;
+  /*Grosor de tipografia*/
+  font-weight: 900;
+  /*Tipo de tipografia*/
+  font-family:'Courier New', Courier, monospace;
+  /*Espaciado entre letras*/
+  letter-spacing: 0.1px;
+  /*borde de la caja*/
+  border: 12px groove black;
+  border-width: 12px 0 12px;
+  /*
+    Un borde tiene distintas propiedades, que
+    se pueden tratar tanto de forma inidividual como
+    en conjunto. Las propiedades de un borde son:
+    - border-width: define el grosor del borde.
+    - border-style: define el estilo del borde.
+    - border-color: define el color del borde.
+    Si colocas solo border, se aplican las 
+    tres propiedades al mismo tiempo.
+
+    Uno puede definir el grosor de cada lado del
+    borde de forma individual.
+
+    Los lados siempre se colocan en sentido horario,
+    - arriba, derecha, abajo, izquierda.
+  */
+  margin: 20px;
+  padding: 20px;
+}
+
+body{
+  padding: 20px;
+}

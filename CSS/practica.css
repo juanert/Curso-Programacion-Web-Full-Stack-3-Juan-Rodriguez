@@ -1,6 +1,10 @@
 p {
   color:whitesmoke;
   background-color: red;
+  /*
+  background-color: red!important;
+  !important le da la prioridad maxima a ese estilo
+  */
 }
 
 .especial{
