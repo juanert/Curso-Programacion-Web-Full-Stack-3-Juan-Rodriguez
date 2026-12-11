@@ -1,14 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+  font-family: "Roboto", sans-serif;
+  font-style: italic;
 }
 
 #ejemplo{
   /*Color de fondo*/
   background-color:brown;
   /*Color de texto*/
-  color: aliceblue;
+  /*
+    Formas de escribir colores en CSS:
+    - Nombre del color: red, blue, green, yellow, etc.
+    - Hexadecimal: #RRGGBB, #RGB, #RRGGBBA
+    - RGB: rgb(255, 0, 0)
+    - RGBA: rgba(255, 0, 0, 1)
+  */
+  color: rgba(49, 15, 15, 0.494);
   /*Tamaño de texto*/
   font-size: 24px;
   /*Grosor de tipografia*/
@@ -36,10 +47,30 @@
     Los lados siempre se colocan en sentido horario,
     - arriba, derecha, abajo, izquierda.
   */
-  margin: 20px;
+
   padding: 20px;
+  width: 100vw;
+  height: 70vh;
+  max-width: 500px;
+  min-width: 100px;
+  max-height: 400px;
+  min-height: 100px;
 }
 
 body{
   padding: 20px;
+  /*
+    - PX: Es la unidad de medida más utilizada en CSS.
+    - EM: Es una unidad relativa, 
+    que depende del tamaño de la fuente del elemento padre.
+    - REM: Es una unidad relativa, que depende del tamaño 
+    de la fuente del elemento raíz (html).
+    - %: Es una unidad relativa, que depende del tamaño del elemento 
+    padre.
+    - VW: Es una unidad relativa, que depende del tamaño de la 
+    ventana del navegador.
+    - VH: Es una unidad relativa, que depende del tamaño de la 
+    ventana del navegador.
+  */
+  font-size: 20px;
 }

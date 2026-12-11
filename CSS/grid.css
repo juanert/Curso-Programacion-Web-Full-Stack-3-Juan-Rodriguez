@@ -1,0 +1,24 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+#cuadricula {
+  /*
+    Display, es una propiedad que determina
+    como se va a mostrar un elemento en la pagina
+    web o si siquiera se mostrara.
+  */
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+#cuadricula > div{
+  background-color: brown;
+}
+
+img {
+  width: 100%;
+}
