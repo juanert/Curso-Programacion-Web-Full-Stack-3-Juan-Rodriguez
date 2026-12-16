@@ -1,0 +1,100 @@
+:root {
+  --color-primario: rgb(90, 4, 90);
+  --texto-primario: black;
+  --texto-secundario: white;
+  --texto-destacado: rgb(246, 246, 6); 
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+ background-color: #fff7ed;
+}
+
+p, h1, h2, h3{
+  cursor: default;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-primario);
+  color: var(--texto-secundario);
+  padding: 10px 20px;
+}
+
+nav > div {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+nav button {
+  background-color: var(--texto-destacado);
+  color: var(--texto-primario);
+  padding: 3px 8px;
+  border-radius: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+/*
+  PSEUDO CLASES
+  Las pseudo clases manejan los estilos de un
+  elemento en un estado en particular. Los estados
+  pueden ser
+  - link: Enlaces no visitados
+  - visited: Enlaces ya visitados
+  - hover: cuando el mouse esta encima
+  - focus: cuando el elemento tiene el foco
+  - active: el instante exacto en el que haces click
+
+*/
+
+a:visited, a:link, a:active {
+  color: var(--texto-secundario);
+  text-decoration:none;
+  transition: all 5s;
+}
+
+a:hover{
+  color: var(--texto-destacado);
+}
+
+#hero{
+  background-color: white;
+  color: var(--color-primario);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  height: 80vh;
+  min-height: 400px;
+}
+
+#hero > h1, #hero > h2 {
+  /*
+    - left: izquierda
+    - right: derecha
+    - center: centro
+    - justify: justificado
+  */
+  text-align: center;
+}
+
+#noticias{
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+img{
+  width: 100%;
+}

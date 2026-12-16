@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  /*
+    Para manejar los ejes de una fila o columna
+    tenemos las siguientes propiedades:
+    justify-content: maneja el eje principal del elemento
+    align-items: maneja el eje secundario del elemento
+    Valores que podemos utilizar
+    - start (inicio, suele ser arriba o a la izquierda)
+    - center (en el medio)
+    - end (al final, derecha o abajo)
+    - space-between (los elementos dentro de la fila o columna
+    se tratan de alejar lo mas posibles uno de los otros)
+    - space-around (los elementos dentro de la fila o columna
+    se tratan de alejar lo mas posibles uno de los otros pero
+    tambien de los bordes)
+  */
+  justify-content: space-between;
+  background-color: burlywood;
+  padding: 10px 20px;
+}
+
+nav > div {
+  display: flex;
+  gap: 20px;
+}
+
+header{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: cadetblue;
+  height: 80vh;
+  gap: 8px;
+}
