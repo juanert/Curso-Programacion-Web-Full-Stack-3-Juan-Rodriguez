@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
 :root {
   --color-primario: rgb(90, 4, 90);
   --texto-primario: black;
@@ -9,6 +11,7 @@
   padding: 0;
   margin: 0;
   box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
 }
 
 body {
@@ -26,6 +29,8 @@ nav {
   background-color: var(--color-primario);
   color: var(--texto-secundario);
   padding: 10px 20px;
+  position: absolute;
+  z-index: 100;
 }
 
 nav > div {
@@ -91,8 +96,52 @@ a:hover{
 #noticias{
   padding: 20px;
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
+}
+
+#noticias > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#noticias h2{
+  font-weight: 600;
+  font-size: 16px;
+  text-align: justify;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3; /* número de líneas */
+  overflow: hidden;
+}
+
+#noticias p{
+  font-weight: 300;
+  font-size: 12px;
+  text-align: justify;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4; /* número de líneas */
+  /*
+    Overflow maneja el desbordamiento del contenido
+    Valores posibles:
+    - auto (Colocara un scroll en caso de ser necesario)
+    - scroll (Siempre mostrara una barra de scroll, aunque no haya
+    desbordamiento
+    - visible (valor por default, muestra el desbordamiento de los elementos
+    - hidden (esconde el desbordamiento
+  */
+  overflow: hidden;
+}
+
+#noticias button{
+  background-color: var(--color-primario);
+  color: var(--texto-destacado);
+  padding: 5px 12px;
+  border-radius: 18px;
+  border: none;
+  cursor: pointer;
 }
 
 img{

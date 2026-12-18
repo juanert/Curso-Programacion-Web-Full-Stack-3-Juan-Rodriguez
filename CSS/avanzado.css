@@ -1,0 +1,59 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  padding: 20px;
+}
+
+.cuadrado{
+  width: 100px;
+  height: 100px;
+  background-color: burlywood;
+  animation: movimiento 10s;
+}
+
+@keyframes movimiento{
+  0% {
+    /*
+      Position maneja donde se vera el elemento
+      posibles valores
+      - absolute (puedo mover al elemento, pero este
+      se quedara en la posicion de forma absoluta
+      incluso colocandose por encima de otros elemento
+      no conserva un espacio fisico)
+      - relative (puedo mover al elemento)
+      - sticky (el elemento se puede desplazar con
+      el movimiento de scroll, pero conversa un espacio
+      fisico)
+      - fixed (fijo en una parte de la pantalla, no
+      conserva un espacio fisico)
+      - static (valor por default)
+    */
+    position: relative;
+    top: 0;
+    left: 0;
+  }
+  25% {
+    position: relative;
+    top: 200px;
+    left: 80px;
+  }
+  50%{
+    position: relative;
+    top: 100px;
+    left: 300px;
+  }
+  75% {
+    position: relative;
+    top: -100px;
+    left: 20px;
+  }
+  100% {
+    position: relative;
+    top: 250px;
+    left: 250px;
+  }
+}
